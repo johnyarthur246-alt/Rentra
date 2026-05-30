@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* ── Brand Palette ── */
+  --color-primary:        #2563EB;
+  --color-primary-dark:   #1E3A8A;
+  --color-primary-mid:    #3B82F6;
+  --color-primary-light:  #EFF6FF;
+  --color-accent:         #F59E0B;
+  --color-accent-dark:    #B45309;
+  --color-success:        #10B981;
+  --color-error:          #EF4444;
+  --color-warning:        #F97316;
+
+  /* ── Neutral Palette ── */
+  --color-bg:             #F8FAFF;
+  --color-bg-alt:         #F1F5F9;
+  --color-surface:        #FFFFFF;
+  --color-surface-alt:    #F8FAFF;
+  --color-text:           #0F172A;
+  --color-text-muted:     #64748B;
+  --color-text-light:     #94A3B8;
+  --color-border:         #E2E8F0;
+  --color-border-strong:  #CBD5E1;
+
+  /* ── Gradient Tokens ── */
+  --gradient-primary:     linear-gradient(135deg, #1E3A8A 0%, #2563EB 60%, #3B82F6 100%);
+  --gradient-accent:      linear-gradient(135deg, #F59E0B 0%, #EF4444 100%);
+  --gradient-card:        linear-gradient(180deg, rgba(0,0,0,0) 50%, rgba(15,23,42,0.85) 100%);
+  --gradient-glass:       linear-gradient(135deg, rgba(255,255,255,0.15) 0%, rgba(255,255,255,0.05) 100%);
+
+  /* ── Spacing (8px base) ── */
+  --space-1:  8px;
+  --space-2:  16px;
+  --space-3:  24px;
+  --space-4:  32px;
+  --space-5:  40px;
+  --space-6:  48px;
+  --space-8:  64px;
+  --space-12: 96px;
+  --space-16: 128px;
+
+  /* ── Radius ── */
+  --radius-xs:   4px;
+  --radius-sm:   8px;
+  --radius-md:   12px;
+  --radius-lg:   20px;
+  --radius-xl:   28px;
+  --radius-full: 9999px;
+
+  /* ── Shadows ── */
+  --shadow-xs:   0 1px 2px rgba(0,0,0,0.05);
+  --shadow-sm:   0 1px 4px rgba(0,0,0,0.07), 0 2px 8px rgba(0,0,0,0.04);
+  --shadow-md:   0 4px 16px rgba(0,0,0,0.09), 0 1px 4px rgba(0,0,0,0.05);
+  --shadow-lg:   0 12px 40px rgba(0,0,0,0.12), 0 4px 12px rgba(0,0,0,0.06);
+  --shadow-xl:   0 24px 64px rgba(0,0,0,0.15), 0 8px 24px rgba(0,0,0,0.08);
+  --shadow-blue: 0 8px 32px rgba(37,99,235,0.25);
+
+  /* ── Typography ── */
+  --font-family:    'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-size-xs:   12px;
+  --font-size-sm:   14px;
+  --font-size-base: 16px;
+  --font-size-lg:   18px;
+  --font-size-xl:   22px;
+  --font-size-2xl:  28px;
+  --font-size-3xl:  40px;
+  --font-size-4xl:  56px;
+
+  /* ── Transitions ── */
+  --ease-spring:  cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-out:     cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms var(--ease-out);
+  --transition-slow: 450ms var(--ease-out);
+
+  /* ── Header Height ── */
+  --header-height: 72px;
+}
