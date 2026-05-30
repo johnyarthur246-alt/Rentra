@@ -21,7 +21,7 @@ DB
 MySQL (Relational)
 
 Executive Summary
-Rentra is a trusted, verified housing and rental web platform engineered for urban African markets, starting with Accra, Ghana. The platform connects verified landlords with verified tenants through a secure, mobile-first interface. It eliminates fraudulent listings, reduces friction in the property search journey, and brings transparency to an industry largely dominated by word-of-mouth and unverified intermediaries.
+Rentra is a trusted, verified housing and rental web platform engineered for urban African markets, starting with Takoradi, Ghana. The platform connects verified landlords with verified tenants through a secure, mobile-first interface. It eliminates fraudulent listings, reduces friction in the property search journey, and brings transparency to an industry largely dominated by word-of-mouth and unverified intermediaries.
 
 This PRD defines the complete product specification across five development phases: UI/UX design, database architecture, backend (Laravel), frontend (HTML/CSS/JS), and mobile extension.
 
